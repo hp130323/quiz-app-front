@@ -1,0 +1,88 @@
+.container {
+  width: 680px;
+  margin: auto;
+  margin-top: 50px;
+  background-color: white;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 40px 50px;
+}
+
+.container hr {
+  height: 2px;
+  border: none;
+  background: #1a0202;
+}
+.start-page hr {
+  height: 2px;
+  border: none;
+  background: #1a0202;
+}
+
+.container h2 {
+  font-size: 27px;
+  font-weight: 500;
+}
+.container ul li {
+  display: flex;
+  align-items: center;
+  height: 70px;
+  padding-left: 15px;
+  border: 1px solid #686868;
+  margin-bottom: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.container button {
+  width: 250px;
+  height: 65px;
+  background: #553f9a;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.container .index {
+  margin: auto;
+  font-size: 18px;
+  padding-top: 5px;
+}
+
+.container .correct {
+  background: #dffff2;
+  border-color: #00d397;
+}
+
+.container .wrong {
+  background: #ffebeb;
+  border-color: #ff4a4a;
+}
+.start-page button {
+  margin: 20px 0px 0px 0px;
+}
+.start-page h2 {
+  margin-top: 5px;
+}
+
+.start-page {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.start-page h1,
+.start-page h2 {
+  margin: 10px 0;
+}
+
+.inline {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 15px;
+}
